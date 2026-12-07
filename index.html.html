@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Presentación: Principios de la Economía">
+  <title>Principios de la Economía | Presentación</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #f4f7fb;
+      background: radial-gradient(circle at top left, #164e63 0, #102b46 42%, #081525 100%);
+    }
+    header {
+      padding: 24px clamp(18px, 4vw, 48px) 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .eyebrow {
+      margin: 0 0 7px;
+      color: #8ddbd2;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-size: .72rem;
+      font-weight: 700;
+    }
+    h1 { margin: 0; font-size: clamp(1.5rem, 3vw, 2.25rem); }
+    .subtitle { margin: 8px 0 0; color: #c4d4e2; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    a.button {
+      color: #062333;
+      background: #8ddbd2;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 999px;
+      transition: transform .15s ease, background .15s ease;
+    }
+    a.button.secondary { color: #f4f7fb; background: #24435e; border: 1px solid #45627a; }
+    a.button:hover { transform: translateY(-2px); }
+    main { padding: 8px clamp(12px, 3vw, 36px) 28px; }
+    .viewer {
+      width: min(1400px, 100%);
+      margin: 0 auto;
+      padding: 10px;
+      border: 1px solid rgba(180, 220, 230, .25);
+      border-radius: 18px;
+      background: rgba(5, 18, 32, .72);
+      box-shadow: 0 24px 70px rgba(0,0,0,.35);
+    }
+    iframe {
+      display: block;
+      width: 100%;
+      height: min(78vh, 820px);
+      min-height: 420px;
+      border: 0;
+      border-radius: 11px;
+      background: #fff;
+    }
+    .help {
+      width: min(1400px, 100%);
+      margin: 16px auto 0;
+      padding: 14px 17px;
+      color: #d4e2ec;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(180, 220, 230, .16);
+      border-radius: 12px;
+      line-height: 1.5;
+      font-size: .92rem;
+    }
+    .help strong { color: #8ddbd2; }
+    footer {
+      padding: 0 20px 24px;
+      text-align: center;
+      color: #91a8ba;
+      font-size: .8rem;
+    }
+    @media (max-width: 600px) {
+      header { align-items: flex-start; }
+      .actions { width: 100%; }
+      a.button { flex: 1; text-align: center; }
+      iframe { min-height: 55vh; height: 65vh; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <p class="eyebrow">Presentación académica</p>
+      <h1>Principios de la Economía</h1>
+      <p class="subtitle">Universidad Central · AE-050</p>
+    </div>
+    <nav class="actions" aria-label="Acciones de presentación">
+      <a class="button" href="https://docs.google.com/presentation/d/1B9Bc8EBmemzkekRl5opguFzxxOFqfKKyGS9BI7wyYYg/edit" target="_blank" rel="noopener">Abrir en Google Slides ↗</a>
+      <a class="button secondary" href="https://docs.google.com/presentation/d/1B9Bc8EBmemzkekRl5opguFzxxOFqfKKyGS9BI7wyYYg/edit?slide=id.h2379e6a8fbaa0ec7_0_2#slide=id.h2379e6a8fbaa0ec7_0_2" target="_blank" rel="noopener">Ir a la diapositiva ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="viewer" aria-label="Visor de la presentación">
+      <iframe
+        src="https://docs.google.com/presentation/d/1B9Bc8EBmemzkekRl5opguFzxxOFqfKKyGS9BI7wyYYg/embed?start=false&loop=false&delayms=3000"
+        title="Presentación Principios de la Economía"
+        allowfullscreen="true"
+        loading="lazy">
+      </iframe>
+    </section>
+
+    <aside class="help">
+      <strong>¿No se muestra la presentación?</strong>
+      Google Slides puede requerir permiso de visualización o que se publique la presentación para insertarla en otra página.
+      Si el visor aparece en blanco, abrí la presentación con el botón superior. Para habilitar el visor, en Google Slides seleccioná
+      <strong>Archivo → Compartir → Publicar en la web → Insertar</strong> y usá el enlace de inserción que Google proporcione.
+    </aside>
+  </main>
+
+  <footer>Este archivo HTML muestra la presentación alojada en Google Slides; necesita conexión a Internet.</footer>
+</body>
+</html>

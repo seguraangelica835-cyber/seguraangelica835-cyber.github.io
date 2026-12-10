@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intercambio Navideño 🎄</title>
+<style>
+:root{--red:#b8323b;--green:#176b4b;--cream:#fffaf1;--ink:#26332d;--muted:#6b756f}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+.welcome{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(circle at top,#287b59 0,#145b43 52%,#0c3e30 100%);color:#fff;text-align:center}
+.welcome-box{width:min(100%,520px);padding:42px 28px;border:1px solid #d7bd78;border-radius:26px;background:linear-gradient(145deg,#fffaf0,#f5eddf);color:#174c39;box-shadow:0 18px 55px #062b2080;position:relative;overflow:hidden}
+.welcome-box:before,.welcome-box:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #d8c58f;border-radius:50%;opacity:.45}
+.welcome-box:before{top:-110px;left:-90px}.welcome-box:after{bottom:-110px;right:-90px}
+.ornaments{color:#b8323b;font-size:20px;letter-spacing:5px}
+.gift-icon{font-size:66px;margin:12px 0 4px}
+.welcome-kicker{font-size:12px;font-weight:800;letter-spacing:5px;color:#b8323b;margin:10px 0}
+.welcome-box h2{font-family:Georgia,serif;font-size:clamp(38px,8vw,54px);line-height:1.02;margin:8px 0 14px;color:#145b43}
+.welcome-copy{font-size:16px;line-height:1.55;color:#58645d;margin:0 0 25px}
+.enter-button{background:#b8323b;color:white;padding:16px 22px;border-radius:999px;font-size:14px;letter-spacing:.4px;box-shadow:0 5px 0 #86252d;transition:transform .15s,box-shadow .15s}
+.enter-button:hover{transform:translateY(-2px);box-shadow:0 7px 0 #86252d}
+.welcome-bottom{font-size:13px;color:#997b39;margin-top:24px}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(135deg,#f4eee2,#e8f1e9);color:var(--ink)}
+header{background:linear-gradient(120deg,#145b43,#1e7654);color:white;text-align:center;padding:34px 18px 28px}
+header h1{margin:0 0 8px;font-size:clamp(27px,5vw,42px)} header p{margin:0;color:#e4f3e9}
+.wrap{max-width:1000px;margin:18px auto;padding:0 14px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:18px}
+.search{flex:1;min-width:200px;padding:12px 14px;border:1px solid #d8ded8;border-radius:12px;font-size:15px;background:white}
+button,.upload-label{border:0;border-radius:10px;padding:11px 14px;font-weight:700;cursor:pointer}
+.primary{background:var(--green);color:white}.secondary{background:#fff;color:var(--green);border:1px solid #b9d2c3}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.card{background:var(--cream);border:1px solid #e6e0d4;border-radius:13px;padding:0;box-shadow:0 3px 12px #1a352010;overflow:hidden}
+.card h2{margin:0;color:var(--red);font-size:17px}
+.item{padding:8px 0;border-top:1px solid #eee6d9}
+.person-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;background:transparent;color:var(--red);padding:13px 14px;border-radius:0;font-size:17px}.person-toggle:hover{background:#f6f0e6}.arrow{font-size:14px;color:var(--green);transition:transform .2s}.person-toggle[aria-expanded="true"] .arrow{transform:rotate(180deg)}.gift-list{display:none;padding:0 16px 13px}.gift-list.open{display:block}
+.item:first-of-type{border-top:0}
+.item-text{font-size:15px;line-height:1.4;margin-bottom:9px}
+.photo-area{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.upload-label{display:inline-block;background:#e8f1e9;color:#145b43;font-size:13px}
+input[type=file]{display:none}
+.preview{display:none;width:100%;max-height:210px;object-fit:contain;border-radius:12px;background:#f0eee8;margin-top:10px}
+.remove{background:#f7e7e7;color:#9b2932;font-size:12px;padding:8px 10px}
+.note{font-size:13px;color:var(--muted);line-height:1.45;margin:8px 0 0}
+.footer{margin:22px 0 35px;padding:15px;background:#fff;border-radius:14px;color:#58645d;font-size:13px;line-height:1.5}
+.empty{display:none;text-align:center;padding:30px;color:var(--muted)}
+@media(max-width:480px){.toolbar{align-items:stretch}.toolbar button{flex:1}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🎄 Intercambio Navideño 🎁</h1>
+  <p>Ideas de regalos · Agregá una foto del artículo que querés</p>
+</header>
+<section class="welcome" id="welcome">
+  <div class="welcome-box">
+    <div class="ornaments">✦　❄　✦</div>
+    <div class="gift-icon">🎁</div>
+    <p class="welcome-kicker">NAVIDAD 2026</p>
+    <h2>Intercambio<br>Navideño</h2>
+    <p class="welcome-copy">La magia está en compartir.<br>¡Descubramos nuestros regalos!</p>
+    <button class="enter-button" id="enterButton" type="button">🎄 ENTRAR AL INTERCAMBIO</button>
+    <div class="welcome-bottom">✨ ¡Que comience la ilusión! ✨</div>
+  </div>
+</section>
+<main class="wrap" id="mainContent" hidden>
+  <div class="toolbar">
+    <input id="search" class="search" type="search" placeholder="Buscar persona o artículo...">
+    
+  </div>
+  <section class="grid" id="cards"></section>
+  <div class="empty" id="empty">No encontramos coincidencias.</div>
+  
+</main>
+<script>
+const people = [
+ {name:"Joselo", items:["Camisa talla M","Pantalón talla 32 (igual que shorts)","Talla 7 americana o 39; de horma ancha","Desodorante: solo uso Gillette en gel","No uso gel","No me gustan los chocolates"]},
+ {name:"Marisol",items:["Cuidado de la piel","Cremas","Maquillaje","Medias deportivas","Comida: cosas de picar saladas","Ropa deportiva","Artículos deportivos","Bolso cruzado para llevar el celular y la cédula","Sandalias","Ropa","Audífonos pequeños o de los grandes"]},
+ {name:"Angélica",items:["Puede ser de los chiquititos o de los grandotes"]},
+ {name:"Roy",items:["Una licuadora","Un palo de piso como el mío","Una colcha matrimonial, pero de hombre"]},
+ {name:"Francinie",items:["Faja talla L","Blusa M (si viene pequeña, entonces L)","Prensas para el cabello","Gorro de satén","Audífonos inalámbricos (hay unos baratos)","Pulseras"]},
+ {name:"Mami",items:["Tinte de pelo negro","Ensure","Creatina","Zapatos de muñeca negros, talla 36"]},
+ {name:"Harold",items:["Camisa L","Short 32"]},
+ {name:"Julián",items:["Peluche"]},
+ {name:"Joshua",items:["Sombrero para explorar con mascarilla"]},
+ {name:"Cindy",items:["Audífonos inalámbricos","Bolsito pequeño para usar como accesorio con vestido"]},
+ {name:"Alec",items:["Almohada"]}
+];
+const cards=document.getElementById("cards");
+function render(){
+ cards.innerHTML="";
+ const term=document.getElementById("search").value.trim().toLowerCase();
+ let shown=0;
+ people.forEach((person,index)=>{
+  if(!(person.name+" "+person.items.join(" ")).toLowerCase().includes(term))return;
+  shown++;
+  const card=document.createElement("article");card.className="card";
+  const button=document.createElement("button");
+  button.className="person-toggle";button.type="button";button.setAttribute("aria-expanded","false");
+  const name=document.createElement("span");name.textContent=person.name;
+  const arrow=document.createElement("span");arrow.className="arrow";arrow.textContent="▼";
+  button.append(name,arrow);
+  const listWrap=document.createElement("div");listWrap.className="gift-list";
+  const list=document.createElement("ul");list.style.cssText="margin:0;padding-left:19px;line-height:1.55;font-size:14px";
+  person.items.forEach(t=>{const li=document.createElement("li");li.textContent=t;list.appendChild(li)});
+  listWrap.appendChild(list);
+  button.addEventListener("click",()=>{
+   const open=listWrap.classList.toggle("open");
+   button.setAttribute("aria-expanded",String(open));
+  });
+  card.append(button,listWrap);
+  cards.appendChild(card);
+ });
+ document.getElementById("empty").style.display=shown?"none":"block";
+}
+document.getElementById("search").addEventListener("input",render);
+document.getElementById("enterButton").addEventListener("click",()=>{
+ document.getElementById("welcome").hidden=true;
+ document.getElementById("mainContent").hidden=false;
+ window.scrollTo({top:0,behavior:"smooth"});
+});
+render();
+</script>
+</body>
+</html>
